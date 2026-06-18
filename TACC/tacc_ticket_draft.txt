@@ -1,0 +1,31 @@
+SUBJECT: My System : Support Report
+==================================================
+Title: SSH connection timeout to login1
+
+Description:
+User is experiencing SSH connection timeouts when trying to reach login1. The full error is: 'ssh: connect to host ... port 22: Connection timed out'. This occurred on node hpcgpt while working in /home/sli4/code/hpcgpt-cli/TACC.
+
+### Conversation History ###
+*user*: I'm having a connection issue on this node. Please run your send_support_report tool to compile a support draft for me.
+*assistant*: Could you describe the connection issue in more detail so I can draft the report?
+*user*: ssh issue
+*assistant*: That's still quite vague. Could you share a bit more detail?
+*user*: I get time out error with ssh
+*assistant*: Is it a specific host you're trying to reach?
+*user*: Target: a specific login node. Error: ssh: connect to host ... port 22: Connection timed out
+*user*: The specific node is login1
+
+Environment:
+  User: sli4
+  Hostname: hpcgpt
+  Current Working Directory: /home/sli4/code/hpcgpt-cli/TACC
+
+Conversation History:
+  user: I'm having a connection issue on this node. Please run your send_support_report tool to compile a support draft for me.
+  assistant: Could you describe the connection issue in more detail so I can draft the report?
+  user: ssh issue
+  assistant: That's still quite vague. Could you share a bit more detail?
+  user: I get time out error with ssh
+  assistant: Is it a specific host you're trying to reach?
+  user: Target: a specific login node. Error: ssh: connect to host ... port 22: Connection timed out
+  user: The specific node is login1

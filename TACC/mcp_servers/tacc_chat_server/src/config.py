@@ -15,18 +15,18 @@ class Config(BaseModel):
     log_file: str = Field(
         default="logs/Latest.log", 
         description="The file to write server logs to")
-    illinois_chat_url: str = Field(
-        description="The URL of the Illinois Chat API, can also be set with the ILLINOIS_CHAT_URL environment variable",
-        json_schema_extra={"env": "ILLINOIS_CHAT_URL"})
-    illinois_chat_api_key: str = Field(
-        description="API key for the Illinois Chat API, can also be set with the ILLINOIS_CHAT_API_KEY environment variable",
-        json_schema_extra={"env": "ILLINOIS_CHAT_API_KEY"})
-    illinois_chat_model: str = Field(
-        description="The model to use for the Illinois Chat API, can also be set with the ILLINOIS_CHAT_MODEL environment variable",
-        json_schema_extra={"env": "ILLINOIS_CHAT_MODEL"})
-    illinois_chat_system_prompt: str = Field(
+    tejas_url: str = Field(
+        description="The URL of the Tejas API, can also be set with the TEJAS_URL environment variable",
+        json_schema_extra={"env": "TEJAS_URL"})
+    tejas_api_key: str = Field(
+        description="API key for the Tejas API, can also be set with the TEJAS_API_KEY environment variable",
+        json_schema_extra={"env": "TEJAS_API_KEY"})
+    tejas_model: str = Field(
+        description="The model to use for the Tejas API, can also be set with the TEJAS_MODEL environment variable",
+        json_schema_extra={"env": "TEJAS_MODEL"})
+    tejas_system_prompt: str = Field(
         default=DEFAULT_SYSTEM_PROMPT,
-        description="System message prepended to each Illinois Chat API request",
+        description="System message prepended to each Tejas API request",
     )
 
     @classmethod

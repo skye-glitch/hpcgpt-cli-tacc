@@ -137,8 +137,8 @@ def main(args: argparse.Namespace) -> None:
     route_fastmcp_logs_to_root(file_log_level)
 
     server = SlurmMCP("Slurm MCP Server", args)
-    server.run(transport="streamable-http", host=args.host, port=args.port, log_level=None, uvicorn_config={"log_config": None})
-
+    server.run(transport="stdio")
+    
 if __name__ == "__main__":
     # Load config and args
     args = parse_command_line()

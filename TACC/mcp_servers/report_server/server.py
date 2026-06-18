@@ -78,20 +78,14 @@ def main(args: argparse.Namespace) -> None:
 
     # Initialize server
     server = ReportMCP("Report MCP Server", args.config)
-    if args.config.mode == "jira":
-        server.jira.connect(auth_method=server.config.jira.authentication_method)
+
+    ### Normal Use
+    server.run(transport="stdio")
 
     ### For testing issue creation
     # test_issue_creation(server)
 
-    ### Normal Use
-    server.run(
-        transport="streamable-http",
-        host=args.host,
-        port=args.port,
-        log_level=None,
-        uvicorn_config={"log_config": None},
-    )
+    server.run(transport="stdio")
 
 if __name__ == "__main__":
     # Load config and args
